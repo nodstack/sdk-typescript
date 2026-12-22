@@ -17,5 +17,11 @@
     "@types/node": "^24",
     "typescript": "^6"
   },
-  "exports": "./index.ts"
+  "exports": {
+    ".": "./index.ts",
+    "./client": "./shared/client.ts",
+    "./remote": "./shared/remote.ts",
+    "./socket": "./shared/socket.ts",
+    "./wire": "./shared/wire.ts"
+  }
 }
